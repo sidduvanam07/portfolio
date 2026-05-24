@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Siddhardha Vanam — Machine Learning Engineer · AI Developer · Data Scientist. B.Tech CSE @ IIIT Sri City. Specialist in building end-to-end ML pipelines, deep learning models, and real-time fraud detection systems.">
+  <title>Siddhardha Vanam — ML Engineer · AI Developer · Data Scientist</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Fira+Code:wght@300;400;500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCROLL PROGRESS BAR -->
+<div id="scroll-progress"></div>
+
+<!-- MOUSE SPOTLIGHT -->
+<div id="mouse-spotlight"></div>
+
+<!-- CUSTOM CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-trail"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo">siddu<span>.</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="nav-status">
+      <div class="status-dot"></div>
+      Open to Internships
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <div class="hero-row">
+    <div class="hero-content">
+      <div class="hero-greeting" id="heroGreeting"></div>
+      <div class="hero-eyebrow">IIIT Sri City · CSE · Class of 2028</div>
+      <h1 class="hero-name glitch" data-text="Siddhardha">Siddhardha<br><span class="accent">Vanam</span></h1>
+      <div class="hero-role">
+        <span class="role-prefix">_</span>
+        <span id="typed-text"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        Results-driven Computer Science Engineering student specializing in <strong>Machine Learning and Artificial Intelligence</strong>, with hands-on experience building <strong>end-to-end ML pipelines</strong>.
+      </p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+        <a href="https://github.com/sidduvanam07" target="_blank" rel="noopener" class="btn-outline">GitHub ↗</a>
+      </div>
+    </div>
+
+    <div class="hero-image-wrap">
+      <div class="hero-image-frame">
+        <img src="avatar.png" alt="Siddhardha Vanam" class="hero-image">
+        <div class="hero-image-ring"><span class="hero-orbit-dot"></span></div>
+        <div class="hero-image-ring-2"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Scroll to explore
+  </div>
+
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="hero-stat-num" data-count="9.03">0.00</div>
+      <div class="hero-stat-label">CGPA</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num" data-count="3">0</div>
+      <div class="hero-stat-label">Projects</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num" data-count="15">0</div>
+      <div class="hero-stat-label">Skills</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label reveal">About Me</div>
+    <h2 class="section-title reveal stagger-1">Engineer.<br>Builder. <span>Explorer.</span></h2>
+    <div class="about-grid">
+      <div class="about-text reveal-left stagger-2">
+        <p>I'm a B.Tech CSE student at <strong>IIIT Sri City</strong> specializing in <strong>Machine Learning and Artificial Intelligence</strong>, with hands-on experience building end-to-end ML pipelines.</p>
+        <p>My experience spans the <strong>full ML lifecycle</strong> — from data collection and preprocessing to feature engineering, model training, evaluation, and iteration. I enjoy applying ML/AI skills to solve real-world, high-impact problems.</p>
+        <p>Currently working on <strong>short-term solar PV output forecasting</strong> using sky imaging data, real-time <strong>credit card fraud detection</strong> using XGBoost, and personalized <strong>movie recommendation systems</strong>.</p>
+        <div class="about-meta">
+          <div class="about-meta-item"><span class="icon"><i class="fa-solid fa-location-dot"></i></span> IIIT Sri City, Andhra Pradesh, India</div>
+          <div class="about-meta-item"><span class="icon"><i class="fa-solid fa-envelope"></i></span> sidduvanam07@gmail.com</div>
+          <div class="about-meta-item"><span class="icon"><i class="fa-solid fa-phone"></i></span> +91 9989193745</div>
+          <div class="about-meta-item"><span class="icon"><i class="fa-solid fa-graduation-cap"></i></span> 9.03 CGPA · Class of 2028</div>
+          <div class="about-meta-item"><span class="icon"><i class="fa-brands fa-linkedin"></i></span> <a href="https://linkedin.com/in/siddhardha-vanam" target="_blank" rel="noopener" style="color:var(--c1);text-decoration:none;">siddhardha-vanam</a></div>
+        </div>
+      </div>
+      <div class="about-right reveal-right stagger-3">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <div class="t-dot t-red"></div>
+            <div class="t-dot t-yellow"></div>
+            <div class="t-dot t-green"></div>
+          </div>
+          <div class="terminal-line"><span class="t-prompt">siddu@dev</span><span class="t-cmd"> ~ $ whoami</span></div>
+          <div class="terminal-line"><span class="t-out">ML Engineer + AI Developer + Data Scientist</span></div>
+          <div class="terminal-line"><span class="t-prompt">siddu@dev</span><span class="t-cmd"> ~ $ cat interests.txt</span></div>
+          <div class="terminal-line"><span class="t-out">["CNN Architecture", "Deep Learning",</span></div>
+          <div class="terminal-line"><span class="t-out"> "Fraud Detection System", "XGBoost",</span></div>
+          <div class="terminal-line"><span class="t-out"> "Recommender Systems", "Model Evaluation"]</span></div>
+          <div class="terminal-line"><span class="t-prompt">siddu@dev</span><span class="t-cmd"> ~ $ echo $CGPA</span></div>
+          <div class="terminal-line"><span class="t-out">9.03 / 10.0 @ IIIT Sri City</span></div>
+          <div class="terminal-line"><span class="t-prompt">siddu@dev</span><span class="t-cmd"> ~ $ echo $STATUS</span></div>
+          <div class="terminal-line"><span class="t-out"><i class="fa-solid fa-circle" style="color:#34C759;font-size:0.6rem;vertical-align:middle;margin-right:4px;"></i> Open to internships</span></div>
+          <div class="terminal-line"><span class="t-prompt">siddu@dev</span><span class="t-cmd"> ~ $ <span class="typed-cursor">_</span></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-cards-grid">
+      <div class="about-card reveal-scale stagger-4">
+        <div class="about-card-title"><i class="fa-solid fa-brain" style="color:var(--c1);margin-right:6px;"></i> ML Specialization (3 Courses)</div>
+        <div class="about-card-sub">Stanford University / Coursera</div>
+        <div class="about-card-body">Completed Supervised ML, Advanced Algorithms (Neural Networks, Decision Trees), Unsupervised Learning &amp; Reinforcement Learning.</div>
+        <div class="badge-row">
+          <span class="badge">Supervised ML</span>
+          <span class="badge">Neural Networks</span>
+          <span class="badge">Reinforcement RL</span>
+        </div>
+      </div>
+      <div class="about-card reveal-scale stagger-5">
+        <div class="about-card-title"><i class="fa-solid fa-sun" style="color:var(--c1);margin-right:6px;"></i> Solar PV Prediction</div>
+        <div class="about-card-sub">Ongoing · SunNET CNN + TensorFlow</div>
+        <div class="about-card-body">Designed a domain-specific CNN architecture (SunNET) for short-term forecasting by extracting irradiance-relevant cloud features from sky imaging.</div>
+        <div class="badge-row">
+          <span class="badge">TensorFlow</span>
+          <span class="badge">CNN</span>
+          <span class="badge">SunNET</span>
+        </div>
+      </div>
+      <div class="about-card reveal-scale stagger-6">
+        <div class="about-card-title"><i class="fa-solid fa-credit-card" style="color:var(--c1);margin-right:6px;"></i> Credit Card Fraud Detection</div>
+        <div class="about-card-sub">Jan 2026 – Present · XGBoost + SMOTE</div>
+        <div class="about-card-body">Built a fraud detection system with class imbalance handling, risk scoring pipeline, and Streamlit dashboard. Achieved ~98% ROC-AUC score.</div>
+        <div class="badge-row">
+          <span class="badge">XGBoost</span>
+          <span class="badge">SMOTE</span>
+          <span class="badge">Streamlit</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-label reveal">Technical Arsenal</div>
+    <h2 class="section-title reveal stagger-1">Skills &amp; <span>Stack</span></h2>
+    <div class="skills-tabs reveal stagger-2">
+      <button class="skills-tab active" onclick="switchTab('ml',this)" id="tab-ml">ML / DL</button>
+      <button class="skills-tab" onclick="switchTab('frameworks',this)" id="tab-frameworks">Frameworks</button>
+      <button class="skills-tab" onclick="switchTab('languages',this)" id="tab-languages">Languages</button>
+      <button class="skills-tab" onclick="switchTab('tools',this)" id="tab-tools">Tools</button>
+    </div>
+
+    <div class="skills-panel active" id="panel-ml">
+      <div class="skills-grid">
+        <div class="skill-card reveal stagger-1"><div class="skill-icon">🤖</div><div class="skill-name">Supervised Learning</div><div class="skill-level"><div class="skill-level-fill" data-w="95"></div></div></div>
+        <div class="skill-card reveal stagger-2"><div class="skill-icon">🧠</div><div class="skill-name">Neural Networks</div><div class="skill-level"><div class="skill-level-fill" data-w="90"></div></div></div>
+        <div class="skill-card reveal stagger-3"><div class="skill-icon">🔍</div><div class="skill-name">Unsupervised Learning</div><div class="skill-level"><div class="skill-level-fill" data-w="85"></div></div></div>
+        <div class="skill-card reveal stagger-4"><div class="skill-icon">🎯</div><div class="skill-name">Classification &amp; Regression</div><div class="skill-level"><div class="skill-level-fill" data-w="92"></div></div></div>
+        <div class="skill-card reveal stagger-5"><div class="skill-icon">📈</div><div class="skill-name">Recommendation Systems</div><div class="skill-level"><div class="skill-level-fill" data-w="90"></div></div></div>
+        <div class="skill-card reveal stagger-6"><div class="skill-icon">⚙️</div><div class="skill-name">Feature Engineering</div><div class="skill-level"><div class="skill-level-fill" data-w="88"></div></div></div>
+        <div class="skill-card reveal stagger-7"><div class="skill-icon">🖼️</div><div class="skill-name">CNN &amp; Sky Imaging</div><div class="skill-level"><div class="skill-level-fill" data-w="88"></div></div></div>
+        <div class="skill-card reveal stagger-8"><div class="skill-icon">📊</div><div class="skill-name">Data Preprocessing &amp; Evaluation</div><div class="skill-level"><div class="skill-level-fill" data-w="92"></div></div></div>
+      </div>
+    </div>
+
+    <div class="skills-panel" id="panel-frameworks">
+      <div class="skills-grid">
+        <div class="skill-card reveal stagger-1"><div class="skill-icon">🔥</div><div class="skill-name">PyTorch</div><div class="skill-level"><div class="skill-level-fill" data-w="88"></div></div></div>
+        <div class="skill-card reveal stagger-2"><div class="skill-icon">🧬</div><div class="skill-name">TensorFlow</div><div class="skill-level"><div class="skill-level-fill" data-w="85"></div></div></div>
+        <div class="skill-card reveal stagger-3"><div class="skill-icon">🔬</div><div class="skill-name">Scikit-Learn</div><div class="skill-level"><div class="skill-level-fill" data-w="92"></div></div></div>
+        <div class="skill-card reveal stagger-4"><div class="skill-icon">⚡</div><div class="skill-name">FastAPI</div><div class="skill-level"><div class="skill-level-fill" data-w="80"></div></div></div>
+        <div class="skill-card reveal stagger-5"><div class="skill-icon">🌶️</div><div class="skill-name">Flask</div><div class="skill-level"><div class="skill-level-fill" data-w="82"></div></div></div>
+        <div class="skill-card reveal stagger-6"><div class="skill-icon">🧠</div><div class="skill-name">Keras</div><div class="skill-level"><div class="skill-level-fill" data-w="85"></div></div></div>
+      </div>
+    </div>
+
+    <div class="skills-panel" id="panel-languages">
+      <div class="skills-grid">
+        <div class="skill-card reveal stagger-1"><div class="skill-icon">🐍</div><div class="skill-name">Python</div><div class="skill-level"><div class="skill-level-fill" data-w="95"></div></div></div>
+        <div class="skill-card reveal stagger-2"><div class="skill-icon">⚡</div><div class="skill-name">C / C++</div><div class="skill-level"><div class="skill-level-fill" data-w="85"></div></div></div>
+        <div class="skill-card reveal stagger-3"><div class="skill-icon">☕</div><div class="skill-name">Java</div><div class="skill-level"><div class="skill-level-fill" data-w="80"></div></div></div>
+        <div class="skill-card reveal stagger-4"><div class="skill-icon">🌐</div><div class="skill-name">JavaScript</div><div class="skill-level"><div class="skill-level-fill" data-w="75"></div></div></div>
+        <div class="skill-card reveal stagger-5"><div class="skill-icon">🗄️</div><div class="skill-name">SQL</div><div class="skill-level"><div class="skill-level-fill" data-w="85"></div></div></div>
+        <div class="skill-card reveal stagger-6"><div class="skill-icon">🐬</div><div class="skill-name">MySQL</div><div class="skill-level"><div class="skill-level-fill" data-w="80"></div></div></div>
+        <div class="skill-card reveal stagger-7"><div class="skill-icon">🎨</div><div class="skill-name">HTML / CSS</div><div class="skill-level"><div class="skill-level-fill" data-w="78"></div></div></div>
+      </div>
+    </div>
+
+    <div class="skills-panel" id="panel-tools">
+      <div class="skills-grid">
+        <div class="skill-card reveal stagger-1"><div class="skill-icon">🐙</div><div class="skill-name">Git &amp; GitHub</div><div class="skill-level"><div class="skill-level-fill" data-w="90"></div></div></div>
+        <div class="skill-card reveal stagger-2"><div class="skill-icon">📓</div><div class="skill-name">Jupyter Notebook</div><div class="skill-level"><div class="skill-level-fill" data-w="92"></div></div></div>
+        <div class="skill-card reveal stagger-3"><div class="skill-icon">💻</div><div class="skill-name">VS Code</div><div class="skill-level"><div class="skill-level-fill" data-w="95"></div></div></div>
+        <div class="skill-card reveal stagger-4"><div class="skill-icon">🐼</div><div class="skill-name">NumPy &amp; Pandas</div><div class="skill-level"><div class="skill-level-fill" data-w="92"></div></div></div>
+        <div class="skill-card reveal stagger-5"><div class="skill-icon">📊</div><div class="skill-name">Matplotlib</div><div class="skill-level"><div class="skill-level-fill" data-w="85"></div></div></div>
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-label reveal">Featured Work</div>
+    <h2 class="section-title reveal stagger-1">My <span>Projects</span></h2>
+
+    <div class="projects-grid">
+      <!-- Project 1: Cloud Image Analysis for Solar PV Prediction -->
+      <div class="project-card featured reveal">
+        <div class="project-bg-num">01</div>
+        <div class="project-tag"><i class="fa-solid fa-circle-dot"></i> &nbsp;Ongoing</div>
+        <h3 class="project-title">Cloud Image Analysis for Solar PV Prediction</h3>
+        <p class="project-desc">Designed and implemented a domain-specific CNN architecture (SunNET) for extracting irradiance-relevant spatial cloud features from sky imager data to enable accurate short-term solar PV output forecasting.</p>
+        <ul class="project-bullets">
+          <li>Designed and implemented a domain-specific CNN architecture (SunNET) for extracting irradiance-relevant spatial cloud features from sky imager data for solar irradiance estimation</li>
+          <li>Trained and evaluated SunNET on real-time sky imagery to enable accurate short-term solar PV output forecasting by learning cloud pattern representations</li>
+        </ul>
+        <div class="project-stack">
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">CNN (SunNET)</span>
+          <span class="tech-badge">Sky Imaging</span>
+          <span class="tech-badge">TensorFlow</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/sidduvanam07" target="_blank" rel="noopener" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-status-badge active">In Progress</span>
+        </div>
+      </div>
+
+      <!-- Project 2: Credit Card Fraud Detection System -->
+      <div class="project-card reveal stagger-2">
+        <div class="project-bg-num">02</div>
+        <div class="project-tag"><i class="fa-solid fa-circle-dot"></i> &nbsp;Jan 2026 – Present</div>
+        <h3 class="project-title">Credit Card Fraud Detection System</h3>
+        <p class="project-desc">Built a real-time credit card fraud detection system using Python, XGBoost, and Streamlit, achieving ~98% ROC-AUC score to handle large-scale imbalanced transaction datasets.</p>
+        <ul class="project-bullets">
+          <li>Implemented preprocessing, SMOTE balancing, and a fraud risk scoring pipeline to address extreme class imbalance and improve detection accuracy</li>
+          <li>Developed an interactive web dashboard with configurable fraud thresholds and real-time risk visualization for intuitive monitoring</li>
+        </ul>
+        <div class="project-stack">
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">XGBoost</span>
+          <span class="tech-badge">Streamlit</span>
+          <span class="tech-badge">SMOTE</span>
+          <span class="tech-badge">Scikit-learn</span>
+          <span class="tech-badge">Pandas</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/sidduvanam07" target="_blank" rel="noopener" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-status-badge active">In Progress</span>
+        </div>
+      </div>
+
+      <!-- Project 3: Movie Recommender System -->
+      <div class="project-card reveal stagger-3">
+        <div class="project-bg-num">03</div>
+        <div class="project-tag">2025 · Completed</div>
+        <h3 class="project-title">Movie Recommender System</h3>
+        <p class="project-desc">Built a content-based movie recommendation system using Python, Flask, and Scikit-learn, featuring a responsive Netflix-style web app interface.</p>
+        <ul class="project-bullets">
+          <li>Implemented cosine similarity and TF-IDF vectorization to compute feature-level similarity and identify latent preference patterns</li>
+          <li>Integrated TMDB API for real-time movie posters and metadata, and pre-processed raw interaction data to improve model quality and relevance</li>
+        </ul>
+        <div class="project-stack">
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">Flask</span>
+          <span class="tech-badge">Scikit-learn</span>
+          <span class="tech-badge">TF-IDF</span>
+          <span class="tech-badge">Cosine Similarity</span>
+          <span class="tech-badge">TMDB API</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/sidduvanam07" target="_blank" rel="noopener" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+          <span class="project-status-badge completed">Completed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-inner">
+    <div class="section-label reveal">Academic Journey</div>
+    <h2 class="section-title reveal stagger-1">Education &amp; <span>Background</span></h2>
+    <div class="timeline-list">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2024 – Present</div>
+        <div class="timeline-title">B.Tech in Computer Science &amp; Engineering</div>
+        <div class="timeline-org">Indian Institute of Information Technology (IIIT), Sri City</div>
+        <div class="timeline-body">
+          <strong style="color:var(--c1)">CGPA: 9.03 / 10</strong>
+          <br>Relevant Coursework: Data Structures &amp; Algorithms, Machine Learning, Artificial Intelligence, Database Systems, Probability &amp; Statistics
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="section-inner">
+    <div class="section-label reveal">Professional Credentials</div>
+    <h2 class="section-title reveal stagger-1">Certifications &amp; <span>Achievements</span></h2>
+    <div class="cert-grid">
+      <div class="cert-card reveal stagger-1">
+        <div class="cert-icon-wrap"><i class="fa-solid fa-certificate"></i></div>
+        <h3 class="cert-title">Machine Learning Specialization</h3>
+        <div class="cert-issuer">Stanford University / Coursera · DeepLearning.AI</div>
+        <div class="cert-desc">3 Courses: Supervised ML, Advanced Algorithms (Neural Networks, Decision Trees), Unsupervised Learning &amp; Reinforcement Learning.</div>
+        <div class="badge-row">
+          <span class="badge">Supervised ML</span>
+          <span class="badge">Neural Networks</span>
+          <span class="badge">Decision Trees</span>
+          <span class="badge">RL</span>
+        </div>
+      </div>
+      <div class="cert-card reveal stagger-2">
+        <div class="cert-icon-wrap"><i class="fa-solid fa-star"></i></div>
+        <h3 class="cert-title">Academic Achievement</h3>
+        <div class="cert-issuer">IIIT Sri City · 2024 – Present</div>
+        <div class="cert-desc">Maintaining 9.03 CGPA at IIIT Sri City while simultaneously building real-world ML projects spanning CNN, Recommendation Systems, and Fraud Detection.</div>
+        <div class="badge-row">
+          <span class="badge">9.03 CGPA</span>
+          <span class="badge">ML Projects</span>
+        </div>
+      </div>
+      <div class="cert-card reveal stagger-3">
+        <div class="cert-icon-wrap"><i class="fa-solid fa-code-branch"></i></div>
+        <h3 class="cert-title">End-to-End ML Workflows</h3>
+        <div class="cert-issuer">Professional Strengths</div>
+        <div class="cert-desc">Proficient in full ML workflows: data collection → preprocessing → feature engineering → model training → evaluation → iteration.</div>
+        <div class="badge-row">
+          <span class="badge">End-to-End ML</span>
+          <span class="badge">Preprocessing</span>
+          <span class="badge">Feature Engg</span>
+        </div>
+      </div>
+      <div class="cert-card reveal stagger-4">
+        <div class="cert-icon-wrap"><i class="fa-solid fa-square-root-variable"></i></div>
+        <h3 class="cert-title">Mathematical Foundations</h3>
+        <div class="cert-issuer">Core to ML Model Design</div>
+        <div class="cert-desc">Strong foundation in mathematics (linear algebra, statistics, probability) critical for ML model development.</div>
+        <div class="badge-row">
+          <span class="badge">Linear Algebra</span>
+          <span class="badge">Probability</span>
+          <span class="badge">Statistics</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-label reveal">Get In Touch</div>
+    <h2 class="section-title reveal stagger-1">Let's <span>Connect</span></h2>
+    <div class="contact-grid">
+      <div class="contact-left reveal-left stagger-2">
+        <p class="contact-intro">Have an internship opportunity, a project idea, or just want to say hi? I'd love to hear from you. I'm actively seeking internship opportunities to apply my ML/AI skills to real-world, high-impact problems.</p>
+        <div class="contact-links">
+          <a href="mailto:sidduvanam07@gmail.com" class="contact-link-item" id="contact-email">
+            <span class="contact-link-icon"><i class="fa-solid fa-envelope"></i></span>
+            <div>
+              <div class="contact-link-label">Email</div>
+              <div class="contact-link-val">sidduvanam07@gmail.com</div>
+            </div>
+          </a>
+          <a href="tel:+919989193745" class="contact-link-item" id="contact-phone">
+            <span class="contact-link-icon"><i class="fa-solid fa-phone"></i></span>
+            <div>
+              <div class="contact-link-label">Phone</div>
+              <div class="contact-link-val">+91 9989193745</div>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/siddhardha-vanam" target="_blank" rel="noopener" class="contact-link-item" id="contact-linkedin">
+            <span class="contact-link-icon"><i class="fa-brands fa-linkedin"></i></span>
+            <div>
+              <div class="contact-link-label">LinkedIn</div>
+              <div class="contact-link-val">siddhardha-vanam</div>
+            </div>
+          </a>
+          <a href="https://github.com/sidduvanam07" target="_blank" rel="noopener" class="contact-link-item" id="contact-github">
+            <span class="contact-link-icon"><i class="fa-brands fa-github"></i></span>
+            <div>
+              <div class="contact-link-label">GitHub</div>
+              <div class="contact-link-val">github.com/sidduvanam07</div>
+            </div>
+          </a>
+          <div class="contact-link-item" id="contact-location">
+            <span class="contact-link-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <div>
+              <div class="contact-link-label">Location</div>
+              <div class="contact-link-val">IIIT Sri City, Andhra Pradesh, India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right reveal-right stagger-3">
+        <form class="contact-form" id="contactForm" onsubmit="handleForm(event)">
+          <div class="form-field">
+            <label class="form-label" for="name">Name</label>
+            <input class="form-input" id="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="email">Email</label>
+            <input class="form-input" id="email" type="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="message">Message</label>
+            <textarea class="form-textarea" id="message" placeholder="Tell me about your opportunity..." required></textarea>
+          </div>
+          <button class="form-submit" type="submit" id="submit-btn">Send Message →</button>
+          <div id="form-success" class="form-success" style="display:none;">
+            <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <span>Designed &amp; Built by <span class="accent-text">Siddhardha Vanam</span></span>
+    <span>© 2026 · IIIT Sri City</span>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fa-solid fa-chevron-up"></i>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>
